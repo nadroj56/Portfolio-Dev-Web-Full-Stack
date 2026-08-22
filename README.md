@@ -1,4 +1,4 @@
-# Portfolio-Dev-Web-Full-Stack
+# Portfolio-Dev-Web-Petits projets de base
 Developpeur Full Stack
 🚀 Portfolio Pro - Full Stack Development
 Bienvenue sur mon espace de développement. Ce dépôt centralise mes projets techniques réalisés pour renforcer mes compétences en développement web (HTML, CSS, JavaScript).
